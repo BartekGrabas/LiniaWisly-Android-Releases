@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:30:19+00:00",
+  "generatedAt": "2026-12-04T14:55:06+00:00",
   "newsletter": [
     {
       "title": "Rosja traci 50 tys. żołnierzy miesięcznie, a postępy są minimalne. Kluczowe dane NATO o wojnie na Ukrainie",
@@ -11,29 +11,36 @@
       "geo": null
     },
     {
+      "title": "Alert RCB przy granicy z Rosją. Jest komunikat",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRl95Q0tjMG1GemhKMW9lcnpzc0toSTY0cVBncHo5N21sdjFyRV9QYWx4RG9CdjVNcnRhUGt3OFlFdWdpRXBabG40bFpfMUlpMHV3QVNFNzRRLUJMSFpHejR5dmN3Q1I3WnBfNlBjc3JhWWRBeU9CcWpidTNIajhZS2RSd1Y?oc=5",
+      "publishedAt": "2026-12-04T07:08:54+00:00",
+      "summary": "",
+      "source": "Polskie Radio 24",
+      "category": "Zagrożenia",
+      "geo": {
+        "label": "Rosja",
+        "lat": 56.0,
+        "lng": 37.6,
+        "scope": "kraj",
+        "approximate": true,
+        "method": "title_keyword"
+      }
+    },
+    {
       "title": "Zestrzeliwać rosyjskie drony i rakiety nad Ukrainą? Niemiecka prasa o trudnej sytuacji NATO i Polski",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT3FWTWF5MFZfNHBQaWoyREUzYmhxZUV3a1RVVTcteFpQak1VZC1HZnBuZlFBUU1zRmVzaWRmam5zUEJEdHRpbDJDVEh2a3BQR2U2VnY3d011cERReWhuRlZhV1VPUVBFTExYUGc2Sjc3VDBRV3NicldDNlpBSlVZanBSODB5aXVyVWIzYXMtSzItWjgzRHdSRThiLWRoS2Q0eV9DbUdhRnR0bFBIMnZac01XaVF5WWZMTEtsSTJGYTdZUS1CNGdxalpzei0zMUlhWVNwU0hhNXNpd9IB2gFBVV95cUxNb1ZLV0NmcUUwVXJvSkpSV3gxaTFQRVNrZXV1WmtpSERMRWU4RnRVb0Q0anFuTEktSExWcUV6dk9PSkRpbjg4cU9ZVk05Rk9QbUNrYjN3N3FmU0VleVQwTmI4MGRjVzNTcGcxMXFaRUxuU0h2VE12blAwVzBfR3ZseE81TUNCc2RIZU1sbkdqcG1FTklKMUotaWRfUVZubmdER3RSNVktZEg3TnFMN0FmN0dsSkdyUVpqMUZqWjY4bm5aVTN3ZDFjV0JzRUtsQ01zRFhjaFB4alJIUQ?oc=5",
-      "publishedAt": "2026-12-03T06:53:50+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcFNHYjZjZHhaaWp1RVhlUVM5S0ltWkNlcEpWYjRmTEtlbEhFTXd4ejdaYlVsZklRaF9kVFNLZ0QyRXRfZ09EM2hsbWVKV21wNEwxNjlsMklxSWRBNXJhT0dOY29KUTBkMWZtVUVvLVp3RzdaSXQ4ck1ZLUxKbTlXTkp4Ul8zMXZPWkJkQWdtUkkzSFRHWnl4MnlUM0RGSktrVDF3MUZyX2MtaDdvOEI0Ym1Wc9IBswFBVV95cUxOSUttS1JCT0VVVjVFcFdhVHFoV0JKaVo4QlViMVl2ajhqS0xpZ2ZhdXRvZ2VrQ3F1dE5kZ1FjSUdSUV9qWTBacDVrLVhSajQxNW9Ecng5czBvU1JzM3RNV2JQUi1ReVFJaXlyMlh6RmUxWFE5b1hfOVNCX3BZQ19OekxTb25RX2VRQ3RKV3l1cWtZR013RWFOVXpJMDBiaWxxSFNCWXh5YjVocmhVTHF0ZENkSQ?oc=5",
+      "publishedAt": "2026-12-03T16:50:43+00:00",
       "summary": "",
       "source": "DW.com",
       "category": "Obronność",
       "geo": null
     },
     {
-      "title": "Rosyjski dron rozbił się w pobliżu polskiej granicy. Alert RCB odwołany",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWko0XzduUDZTM1VOajJuRWdpbkoyLW1GQmo5RThLc25hN0xkUTZObzd1U1M3alM1MzhtemM2Zng3VkFrQmtPeUJJY21PRUItamZVQkVoZ0pFVmNMVTdOaFFiYVphY3ZfT1pFOW11MTc0M3dRZnEtSzdvemY4d2JBa2VVZGQ1NVZta2pwOVNSaUhXSklYWFFSeVNZVS14SFhUVEpz?oc=5",
-      "publishedAt": "2026-11-30T18:14:14+00:00",
+      "title": "Wyciek danych i kodów z kart. Polska sieć ostrzega klientów",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTFB3Tmk3SHpuc3o1TEh5SnptQWJlUVpNb2hKbEczUG54RjVnVWZCNGMtNHhINENkTGV1aTdkZmZBQkx4bFMzaC01SXNsdC1CcDhWQ1JJZjB4bW5TYi1IblBZZG9wM0VGMXBoNnBUb1FxQmU2QVR3UjY5Ym9FZDJVVk83alNfbkQ2dnlEQms4OUQwdHM1aG91N3VJODM?oc=5",
+      "publishedAt": "2026-12-02T08:06:43+00:00",
       "summary": "",
-      "source": "TVP Lublin",
-      "category": "Zagrożenia",
-      "geo": null
-    },
-    {
-      "title": "Fałszywe SMS-y o mandatach: ostrzeżenie CERT Polska",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZDYtRHUwRi1iNlZpaTA0NDRFOHoxenNfa2tWWkVYVy1KZW1pMHlueTZYVktlNVNxTktJdUZTWGpzYVZHdWVXSXpOdjN0d0NHZHUtSEZWZU9NVzVMRnk4dXEycHRJd0Rycm9lVElYVUh2VUtLU0FpZEsxRklMeTZ5amgwN3B2Vnl1OTJnVHJISDdhWWpQY1RkaFlJSGJ2M24xdV9oMF8tMF82a0k0MzJtRF9uOElQSURKQWk5R0owOA?oc=5",
-      "publishedAt": "2026-11-30T08:00:00+00:00",
-      "summary": "",
-      "source": "KarloBag.eu",
+      "source": "Wiadomości Onet",
       "category": "Cyberbezpieczeństwo",
       "geo": {
         "label": "Polska",
@@ -54,20 +61,31 @@
       "geo": null
     },
     {
-      "title": "Sikorski apeluje do NATO o przechwytywanie rosyjskich rakiet i dronów",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWprZ1NJSFdBMUdoNnBCLS0xM2hfV1lfd0RESFY0X0kyUWNtYjUtZHg3YW1hSFdqTkl5WEZmaktNN3BOZk9XQnZDYnl1VGpYTEVRUTRBdFlMUXBPV2t2ZEVxdDFHRUMyRGdvVEZ5SEZkZ2w2bWdnRVNzVkVuMVE2Z0loYzhjbjFVV3ZWdE5JVE0?oc=5",
-      "publishedAt": "2026-12-02T18:57:56+00:00",
+      "title": "RCB rozesłało alert do mieszkańców. Syreny alarmowe pójdą w ruch",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbFFCZThLMXE4a25qZjNJNjRsWXF2dFNaNmhKeXVBaEpqRE9TYXBGQ0VfOENOZ2VsMjBMM0w1a2JWRWlRUWFQXy1aQUFDcDVzRk1HNEozQ0xmNnl6UjhRNlFIczN4bE5wSUFKdUtVWjdXRWFEbnNjTnY0M19idjhYbXRjVXVzMHFtNWZCSFcyNmp0cUU0d3VhSndBdmw3Uk1uOXcxandMVk5YUzNmcWNaZXFFYnI?oc=5",
+      "publishedAt": "2026-12-04T11:43:00+00:00",
       "summary": "",
-      "source": "https://dzienniknarodowy.pl/",
+      "source": "Fakt",
+      "category": "Zagrożenia",
+      "geo": null
+    },
+    {
+      "title": "Generał Piotr Błazeusz o liście generała Wiesława Kukuły do NATO. \"Wojsko zawsze zakłada najgorszy scenariusz\"",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZk9xbVRvbUkxMFRNR2ppcGFzNFR0RjlhY2FmNXhRNzlDenNBNWNpYzhKLUJtLXZ2ejlHdmVEYldvWkc4MFdVakJvT0xSbmt4Qk8tN0d2a2ZSWFpZWUdUY1ZGcF9nbjZka3RPVGRTV1o1QTBOZDVMS1Y1MHFKQ28tRlVNY2xxRTl2ODNCeV9iR2JmZmt4ek9VdF93S2g4Q1N5SnpWTGFR?oc=5",
+      "publishedAt": "2026-12-04T13:39:24+00:00",
+      "summary": "",
+      "source": "TVN24",
       "category": "Obronność",
-      "geo": {
-        "label": "Rosja",
-        "lat": 56.0,
-        "lng": 37.6,
-        "scope": "kraj",
-        "approximate": true,
-        "method": "title_keyword"
-      }
+      "geo": null
+    },
+    {
+      "title": "Wojna na Ukrainie. Rekordowa liczba Białorusinów w rosyjskiej armii",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaVlBY2NkNGlUZkhkVEppRUVCSmFkUGRqS01mbFItSFlMSHZJQUEwa1Z3T19Fck9VYTFWZDczRldfM2JoenE5VFc0ME9uM1ZLUUZKS0xZOGcyaENtTE1CcldGU0RISXNVRUdoVk9pUFpjaXRVVGJiYVNnUkFOZEJiMU0yUzV6MXVYNnRGR2dxN1FqS0hQR2tTV2lLaDhpVS14LUZ2Q3djc9IBpAFBVV95cUxNQ0RiSGItbXg2b09Md0RnRmRIZ3lIV2NPQTR6dVA0RURBbTJEdXV1Q0dweV9KQWxZUVkzcU5VMm5EQ25kU2FPckJrM29qNjV4TmJqMkdRSWhvdHRFYUpfMFFpN2U4NW94RlVIeXhDV0dGMjAwTURzcjM5b01qOHNqQjYxTnVwaEc5Y095RlY5eWI0QWpmVFFwd3J2QVlKVFVYYVVRLQ?oc=5",
+      "publishedAt": "2026-12-01T15:37:00+00:00",
+      "summary": "",
+      "source": "Do Rzeczy",
+      "category": "Geopolityka",
+      "geo": null
     },
     {
       "title": "Syreny w powiecie strzeleckim 3 grudnia. Alert RCB: to trening systemu alarmowania",
@@ -79,61 +97,11 @@
       "geo": null
     },
     {
-      "title": "Kambodża: śledztwo w sprawie obietnic pracy w Rosji i wysyłania obywateli kraju na wojnę z Ukrainą",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORWpweXVuYlhTUTZtVUkyVWZPU1Nvc3Vsa01OS3lZNHR2ZFptMTVCdUlUXzF6U1pYWTA5VDl2dDNlaDNxY0ctSzJUWXhSZ2RDcUJPMFRLLTZibG9EbGU1ZFJYS0FpbGh0cU9HQ3JJcjBhb0dVcTJOdXRyOGstMTYzR0pEN3dzVk1SNm1BcmdELVEzUmRBc2o0VzIzUnZhYUZjT1N0WkUxSDZzdkxCMUpVb0hycEFHT1lwUWtFdG9MTjdCV05VX3pZeTVtd2szRklpYnc?oc=5",
-      "publishedAt": "2026-12-02T18:01:55+00:00",
-      "summary": "",
-      "source": "RadioMaryja.pl",
-      "category": "Geopolityka",
-      "geo": null
-    },
-    {
-      "title": "NATO a zestrzeliwanie rosyjskich rakiet i dronów nad Ukrainą. Marco Rubio ws. Polski : „To nic kontrowersyjnego”",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV2RUWGhDN0tBRWJOVXp6RUIwMFhTUnJvdVQ0OGpjR1QtTlQzcFZxUEhTM3hub2plcDQzT0tiZnRteFNCZ1c5LUt4S19wS2ZoOGNjbjExbG9maGhqNnlmX0pfX000aUw3bUQ2RkdIamhYaWRyUkhyZGNiN2V0cEMyWVFob3VSbEZtOGFUXy1QY01nd3Jxd2kxY0h6QkJIZkJxQVFIaTdiNEZTM1dDNGpNZllsSE9pVTgzNkpfWHVqQzBEUU1Hc0hr0gHMAUFVX3lxTE9wcjZsbUVnWUxEY09rSzZRc1NGODA0RU9ZWktGVmNqazNhUGVRTk9qVXVjZEdpZzk5ck9rZkZLM0lTcmJrT2NmV1FtNFByZThCOFZNY3djMXc2UEtlalQtTlJPendmeE42enlaZko3c2JtYk9ReGotNkZiMndHaTBYUHpyMGlKYmlEMlRSWFh1SERWRjRGZ1pBRnhsRVBxUjVXUkQ0OFJEQVNVVl9YVk11bFVOWmE2MXJRWjF1UXlacXI4MDBONnMzVmdXSg?oc=5",
-      "publishedAt": "2026-12-02T13:24:45+00:00",
-      "summary": "",
-      "source": "Kronika24.pl",
-      "category": "Obronność",
-      "geo": null
-    },
-    {
-      "title": "Komunikat RCB: zagrożenie z powietrza 30 listopada. Alerty dla lubelskiego i podkarpackiego",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2plOUZpOG9Td2dXNS0xRlFpeEJ0X3BUeC1WbF92akc2QVBYYjZiWVJsNHBnUUxmU243TG5xbkdPT0h5X1ZMX2VYZzB5c3g4ZHhUa0xjOXBucDhLbU9zeEFCOXZOSjRpbmpFRVJXdFJkbUdWWVVQSE9taFQ4X2hsMVA0UC1BemZMUWNvTzBjUDZ3MlZzWms0?oc=5",
-      "publishedAt": "2026-11-30T07:57:53+00:00",
-      "summary": "",
-      "source": "Nasza Polska",
-      "category": "Zagrożenia",
-      "geo": {
-        "label": "Podkarpackie",
-        "lat": 49.9,
-        "lng": 22.0,
-        "scope": "województwo",
-        "approximate": true,
-        "method": "title_keyword"
-      }
-    },
-    {
-      "title": "Pierwsze 72 godziny wojny z Rosją. Symulacja pokazała, jak zareagowałoby NATO",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN0tCVGl5SktzLTA0RkpHaEQ5LUlIT2tBTEhhVkZCM1Jpa3lYZWN6N0p0OExwTV9PdFVIMFlNdzN5RDVvYW1TV1hRcFE2QjVob1puY3FCZm1ZX3pLQXdLd0VmSUhXLU5rYVhZOWdMMmE0VFF0WHR2dy1uUDNBTXFqa3VvNW1lMGh1ZDJ0MUJJWkRDU0t6MHRvdzBVVW03VUtubHI2cDF1QQ?oc=5",
-      "publishedAt": "2026-12-02T13:53:47+00:00",
+      "title": "Pioruny docenione w NATO. Polskie pociski jadą za granicę",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0pLM3NYLTU0UXlTb2lzRFg5OWdjd0c1V09DVjRqb3ktODdzNXIxV243NzVnS1JxSk5vdXpHQXJtZGp3dUZ1NjNhNkV6ZjIyeFRIVEtkc0c5aG5hQ0pTdmV0eVF1alRuY0FYYmhhU0JFYkdHcXNjQnlUZWVBSUtYVGFXdk9kaDlmaklzVmVhSUZXVko2a1dmYVo4Xy0?oc=5",
+      "publishedAt": "2026-12-04T12:47:47+00:00",
       "summary": "",
       "source": "Wiadomości Onet",
-      "category": "Geopolityka",
-      "geo": {
-        "label": "Rosja",
-        "lat": 56.0,
-        "lng": 37.6,
-        "scope": "kraj",
-        "approximate": true,
-        "method": "title_keyword"
-      }
-    },
-    {
-      "title": "Rakiety i drony nad Polską. Parafianowicz wskazał na problem NATO",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2VtVmxpWnBxQlIydzJLblBsVHZ2SlRtd2NjRU5FTGRMaU1LZ1RRTkpyak9IZWRrMVBGMVVlU3lBWjl5UVdIV2tINzlBV0RDQTVWak5uRmY4S1BGUDBtU1RmU045X0YxRzhDaURwU1JrY3N1TWRFQXVTYnY3M0lFeGM4SlR0YWc1Sm5yeXNZOGVaYlNxSWlWY1M5cTFtY2hGdktnNE41aE9TZmc?oc=5",
-      "publishedAt": "2026-12-01T11:31:38+00:00",
-      "summary": "",
-      "source": "WP Wiadomości",
       "category": "Obronność",
       "geo": {
         "label": "Polska",
@@ -145,41 +113,73 @@
       }
     },
     {
-      "title": "Czy Polsce grozi atak ze strony Rosji? Szef BBN ujawnia, co wiadomo o potencjalnym zagrożeniu",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNallHRzNheF9qakZ5MG80MTRma0NlR1E5bmEyNkJaclkxQjBKN3BqdFJuamlKUmNMU0E2SGZ3b1g1dkhIaTJ0bFJ4TkNCM3RyS1gtZTJMQ29WUjBGTWFPWU11aVB3OW5MNURvUzRrNTdVOFBHSGFkU2F3bDdlSlo0RTRCZHRZM0hNSjFGdFlyVy1zYkxDc2FyV0lBUlBraThHVkRodXMzVQ?oc=5",
-      "publishedAt": "2026-12-02T10:16:08+00:00",
+      "title": "Gen. Stanisław Koziej: Trwa druga zimna wojna, list gen. Kukuły do NATO może być jej częścią",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdnpqWEoyMDF6ZkJ1M1MzV3RIYWg4TU03b0Z2NGxlS3VrT3RjN1c0S01mM2V6UGNTbjE4UEU2RHZTLU1OR2xsWXB2TlNkejVjYmppb0pPVGtqV3VZOTdOS3JtdmhVWTA3YVdSZlFrclM1MTFZS3hpSlV6SnJIcmU1X2hJMFoxM3ZCOVVnem85N2VVV2w2bkFmUE92dTRmeG5zTXlYQjVuU2lFLTlXMGU4dkVMSVZYRFNMZFYwZGs0WU45eEYwOE5GeVN2ckVwWnc0LUE?oc=5",
+      "publishedAt": "2026-12-04T14:24:45+00:00",
       "summary": "",
-      "source": "Polskie Radio 24",
-      "category": "Zagrożenia",
+      "source": "Rzeczpospolita",
+      "category": "Geopolityka",
       "geo": null
     },
     {
-      "title": "Rubio o wojnie w Ukrainie: konflikt niesie zagrożenie rozlania się w sposób niewyobrażalny",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmJEWkEtTWVQcFZ5OHpGZmN0bXlwX3JONnBqZVR1b2docEZDLVZuMHlJTERVNzd3dVlxeG9pRmlYdVBoaGxQZy1TWHhidS10RTJfMWNiY0xLaG9wVC1PV3BFYU1ZTEdmTnFCRHhQUmxXZXpTcmFfamxxdWxUVW1KdVA2TnB5UEJTYWsxYzM2bTVvV3dzYWI4MTFibWd1ZEQ3QVE3NkVHZkM?oc=5",
-      "publishedAt": "2026-12-02T11:27:14+00:00",
+      "title": "Ważna zmiana. Polska uznaje, że zagrożenie naszej granicy jest czymś stałym",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUxZQm5zeU5TQ0lXbDVfcTRfT2paTVhyQTVCTUJtQXNGRmZlMnM0OWZGQnVONHpfcHlVY0l4Z29QMlBsV3A4MWFzR0N4YkJVbENvWFNIV3plbV9tYk5ZUV9zdTVyclU4ZTAxTWJCV0NuWENPWmE2ZkpiMUtMa3ZmQkZTdnVWSmtnV014azFRY3J4aHgyX0lkbGFraTI1QVQxMmlqa2lQOXFlRk1qMXV6NUc4QUdnWms3UzJKMw?oc=5",
+      "publishedAt": "2026-12-01T16:22:00+00:00",
       "summary": "",
-      "source": "Polska Agencja Prasowa SA",
-      "category": "Geopolityka",
+      "source": "Rzeczpospolita",
+      "category": "Zagrożenia",
       "geo": {
-        "label": "Ukraina",
-        "lat": 49.0,
-        "lng": 31.2,
+        "label": "Polska",
+        "lat": 52.0,
+        "lng": 19.2,
         "scope": "kraj",
         "approximate": true,
         "method": "title_keyword"
       }
     },
     {
-      "title": "Kłęby dymu w centrum Kijowa. Dron uderzył obok ambasady kraju NATO",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGY5RGRrMnM1ZnMxckM4SENGT2ZVelFGUWRFMlE2RUdhSll5LUVhbTJZMloxdmduZzlTRXZhdXpBU3ctX3ZjdGhoNXlSeGJaU2ZIUXdVVnlZdUJySFR5OHM1WVJvVkVoQlA0REZ6OWNHR040ZTk4WVZyRzI3VXZ2YUZDYWw0dGR6Y3pEVmkyUGROWjhzS1MtblY5YUN2Wi0wYUJ2OVVKd1Q1bHFobWdqcW50Zk1fZTdFcHlhNHlhbjhCb0VPMkE?oc=5",
-      "publishedAt": "2026-12-02T17:37:00+00:00",
+      "title": "Polski Polaris trafia do Wojska Polskiego. Pierwszy kontrakt FlyFocus z MON na drony rozpoznawcze",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWjlIbnd0OF91T1Bnb0YyYkZ0dzBqQnZmOV84cmMzQmJXOXZ3UnRDWlFNRG5sejBiNHpZSFlwR2hwWWUtZ1VsdVZNRk13R0ZBeE5Eb1JQeHlUTDFCNUJOZDQ2Z0ZhOVh5RXRSMm5HMU5RUWpQaDdLanAzVGo4X1plbjhvME9OQXpGYVdBVUlKTW1ZUTdOQXJzbm1TU1pram50NndsdGNISTBUU3pzdDRaQWdCRDVpXzJveDZ3dlE1TDktNzZiWjA4bmVmcEtaTmR5cGM4?oc=5",
+      "publishedAt": "2026-12-04T11:28:51+00:00",
       "summary": "",
-      "source": "PolsatNews.pl",
+      "source": "Strefa Obrony",
       "category": "Obronność",
       "geo": {
-        "label": "Kijów",
-        "lat": 50.4501,
-        "lng": 30.5234,
+        "label": "Polska",
+        "lat": 52.0,
+        "lng": 19.2,
+        "scope": "kraj",
+        "approximate": true,
+        "method": "title_keyword"
+      }
+    },
+    {
+      "title": "Rosja prowokuje nad Bałtykiem. Samolot rozpoznawczy 40 km od Jarosławca",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmNsS3h6RURlanNrMmFocUxqVUNWdjVUT1lZZFhtaHk4SWhiRlpPSHF3TEFKZjFoX3VmY1BKWGVIVm1va1dyTzFua0pKY2s3TVFFbmNyMDNxTjJfQXA2UGd5SXF0MVBlYThJMzVPaUNzejB6eDU0UUdaa3ltVkNhU2JjanVobGEtbVp5MzJpMkV5d21nRXVkcVVyZDRjMWNmRXM5b0xTelhEdUJhSUh1NW16SV9DOVZVcURLcGx4SE1aOG1zdDdhYVE0OFF5T0k?oc=5",
+      "publishedAt": "2026-12-04T13:53:00+00:00",
+      "summary": "",
+      "source": "Portal Samorządowy",
+      "category": "Geopolityka",
+      "geo": {
+        "label": "Rosja",
+        "lat": 56.0,
+        "lng": 37.6,
+        "scope": "kraj",
+        "approximate": true,
+        "method": "title_keyword"
+      }
+    },
+    {
+      "title": "Syreny w gminie Liszki zawyją 4 grudnia. Alert RCB informuje o zaplanowanych ćwiczeniach w powiecie krakowskim",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNUlFWUdQN29ld0s3T3ZZaHBHamkzWjVhcmExRlVEN1BRU0g3QWhKVDJHR2JQa3h4MU5tc3ZkTWFaYl9jUGstX05McWYycmlGM2NJd1hjVlQ1dGxWR0lES2dCZkFzby03LS1yYkxJa2MtSFBDX1d5dWhKS2h3N1pSRXRMelJYdmVJU3dWMnNTMzlXNGw5UThic3dUMTg3UzVMaWU4a3pCYXVWRTZUOTEybl95bnNyYkQ2T1kzTno4ZHB4UEZHRFh2THBSN3Q2NzNrcUFB?oc=5",
+      "publishedAt": "2026-12-04T10:05:00+00:00",
+      "summary": "",
+      "source": "Kraków Radio ESKA",
+      "category": "Zagrożenia",
+      "geo": {
+        "label": "Kraków",
+        "lat": 50.0647,
+        "lng": 19.9445,
         "scope": "miasto",
         "approximate": true,
         "method": "title_keyword"
